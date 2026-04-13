@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Ecomm.Api/Ecomm.Api.csproj" Id="7150d965-03c2-42e4-a61f-8d051fc7a4fc" />
+    <Project Path="Ecomm.core/Ecomm.Core.csproj" Id="609cef18-62fd-46b8-aaf2-03d3e4b95a7f" />
+    <Project Path="Ecomm.Infrastructure/Ecomm.Infrastructure.csproj" Id="15a27c4c-c44d-4c18-a872-5ff598a3f1ef" />
+  </Folder>
+</Solution>
